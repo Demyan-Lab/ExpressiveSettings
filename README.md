@@ -1,2 +1,29 @@
-# ExpressiveSettings
-Expressive Material 3 system settings hub with live device stats &amp; volume slider. Built with Kotlin &amp; Jetpack Compose in Termux.
+# ⚙️ Настройки+ (ExpressiveSettings)
+
+![Kotlin](https://shields.io)
+![Jetpack Compose](https://shields.io)
+![Material 3](https://shields.io)
+
+Современный хаб системных настроек в стиле **Material 3 Expressive** с живой телеметрией устройства, полностью созданный на смартфоне в **Termux**.
+
+---
+
+### ✨ Особенности
+* **Живая карточка устройства:** Отображение модели смартфона, версии Android/API, заряда батареи и свободной ОЗУ в реальном времени.
+* **Expressive-слайдер громкости:** Выразительный регулятор мультимедиа с точным индикатором в процентах.
+* **Быстрый доступ к разделам:** Крупные карточки Wi-Fi, Bluetooth, экрана и яркости с плавным переключением тем.
+* **Компактный размер:** Всего ~7.9 МБ без рекламы и фонового мусора.
+
+---
+
+### 📥 Скачать
+Забирай последнюю версию **`ExpressiveSettings.apk`** во вкладке [**Releases**](../../releases/latest).
+
+---
+
+### 🛠️ Стек разработки
+* **Язык:** Kotlin
+* **UI:** Jetpack Compose + Material You (3)
+* **Среда сборки:** Termux (прямо на Android!)
+
+*Powered by **Demyan & ✦Gemini** 🚀*
